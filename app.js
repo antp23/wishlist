@@ -10,16 +10,8 @@
   let filter = "all";
   let lastPickId = null;
 
-  function usdPrice(card) {
-    if (!card.dataset.price) return null;
-    const price = Number(card.dataset.price);
-    return Number.isFinite(price) ? price : null;
-  }
-
   function matches(card) {
-    const price = usdPrice(card);
-    if (filter === "all") return true;
-    if (price === null) return false;
+    const price = Number(card.dataset.price);
     if (filter === "under-200") return price < 200;
     if (filter === "mid") return price >= 200 && price <= 400;
     if (filter === "over-400") return price > 400;
@@ -35,14 +27,8 @@
   function apply() {
     const sort = sortEl.value;
     const ordered = cards.slice().sort(function (a, b) {
-      if (sort === "price-asc" || sort === "price-desc") {
-        const priceA = usdPrice(a);
-        const priceB = usdPrice(b);
-        if (priceA === null && priceB === null) return Number(a.dataset.order) - Number(b.dataset.order);
-        if (priceA === null) return 1;
-        if (priceB === null) return -1;
-        return sort === "price-asc" ? priceA - priceB : priceB - priceA;
-      }
+      if (sort === "price-asc") return Number(a.dataset.price) - Number(b.dataset.price);
+      if (sort === "price-desc") return Number(b.dataset.price) - Number(a.dataset.price);
       return Number(a.dataset.order) - Number(b.dataset.order);
     });
 
