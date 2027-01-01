@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthony's Wishlist</title>
+  <meta name="description" content="Anthony's gift wishlist: six things he'd love and would never buy himself. Telescope, 3D printer, hitch, and more.">
+  <meta name="theme-color" content="#12203a">
+  <link rel="canonical" href="https://antp23.github.io/wishlist/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="og.jpg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Anthony's Wishlist">
+  <meta property="og:title" content="Anthony's Wishlist">
+  <meta property="og:description" content="Six gifts Anthony would love and would never buy himself. Tap a card, peek at the price, and open the real product page.">
+  <meta property="og:url" content="https://antp23.github.io/wishlist/">
+  <meta property="og:image" content="https://antp23.github.io/wishlist/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Anthony's Wishlist preview with six gift photos">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anthony's Wishlist">
+  <meta name="twitter:description" content="Six gifts Anthony would love and would never buy himself.">
+  <meta name="twitter:image" content="https://antp23.github.io/wishlist/og.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#wishes">Skip to the gifts</a>
+
+  <header class="hero">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="kicker">A tiny gift shop, just for him</p>
+      <h1>Anthony's Wishlist</h1>
+      <p class="tagline">The stuff I'd love, and would never buy myself.</p>
+      <p class="hero-note">Six wishes. Real prices. Tap <strong>View it</strong> to open the shop page.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="toolbar" aria-label="Find a gift">
+      <button class="surprise" type="button" id="surprise-btn">
+        <span aria-hidden="true">🎲</span> Surprise me
+      </button>
+
+      <div class="toolbar-row">
+        <label class="sort-label" for="sort">Sort</label>
+        <select id="sort" name="sort">
+          <option value="original">Wishlist order</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </div>
+
+      <div class="chips" role="group" aria-label="Filter by price">
+        <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="under-200" aria-pressed="false">Under $200</button>
+        <button class="chip" type="button" data-filter="mid" aria-pressed="false">$200–$400</button>
+        <button class="chip" type="button" data-filter="over-400" aria-pressed="false">$400+</button>
+      </div>
+
+      <p class="status" id="status" role="status" aria-live="polite">Showing all 6 wishes.</p>
+    </section>
+
+    <main id="wishes" class="grid">
+      <article class="card" id="wish-seestar" data-price="664" data-order="1">
+        <div class="photo">
+          <img src="images/seestar-s30-pro.jpg" alt="Seestar S30 Pro smart telescope on a small tripod" width="800" height="800">
+          <span class="badge" aria-hidden="true">🔭</span>
+        </div>
+        <div class="body">
+          <h2>Seestar S30 Pro smart telescope (ZWO)</h2>
+          <p class="price">$664</p>
+          <a class="view" href="https://www.seestar.com/products/seestar-s30-pro" target="_blank" rel="noopener noreferrer">View it</a>
+        </div>
+      </article>
+
+      <article class="card" id="wish-bambu" data-price="509" data-order="2">
+        <div class="photo">
+          <img src="images/bambu-p1s.jpg" alt="Bambu Lab P1S enclosed 3D printer" width="1000" height="949">
+          <span class="badge" aria-hidden="true">🖨️</span>
+        </div>
+        <div class="body">
+          <h2>Bambu Lab P1S 3D Printer</h2>
+          <p class="price">$509</p>
+          <p class="note">Enclosed 3D printer. Buy from Bambu's official store for the 2-year warranty. The AMS Combo adds multicolor.</p>
+          <a class="view" href="https://us.store.bambulab.com/products/p1s" target="_blank" rel="noopener noreferrer">View it</a>
+        </div>
+      </article>
+
+      <article class="card" id="wish-ract" data-price="359" data-order="3">
+        <div class="photo">
+          <img src="images/ract-keypad.jpg" alt="RACT Keypad rifle rack holding a rifle on a wall" width="799" height="1000">
+          <span class="badge" aria-hidden="true">🔐</span>
+        </div>
+        <div class="body">
+          <h2>RACT Keypad Rifle Rack (Vara Safety)</h2>
+          <p class="price">$359</p>
+          <a class="view" href="https://varasafety.com/products/ract-keypad-rifle-shotgun-safe" target="_blank" rel="noopener noreferrer">View it</a>
+        </div>
+      </article>
+
+      <article class="card" id="wish-bw" data-price="269" data-order="4">
+        <div class="photo photo-dark">
+          <img src="images/bw-ts10037b.jpg" alt="B&amp;W Tow &amp; Stow adjustable ball mount TS10037B with dual chrome balls" width="800" height="1000">
+          <span class="badge" aria-hidden="true">🛻</span>
+        </div>
+        <div class="body">
+          <h2>B&amp;W Tow &amp; Stow Adjustable Ball Mount (TS10037B)</h2>
+          <p class="price">$269</p>
+          <p class="note">For his 2010 Toyota Tundra 4x4 four-door with a 2" receiver. Get exactly part TS10037B (2" shank, 5" drop, dual ball 2" and 2-5/16", black), preferably from B&amp;W directly.</p>
+          <a class="view" href="https://www.bwtrailerhitches.com/products/tow-stow-adjustable-ball-mount-ts10037b" target="_blank" rel="noopener noreferrer">View it</a>
+        </div>
+      </article>
+
+      <article class="card" id="wish-bonsai" data-price="160" data-order="5">
+        <div class="photo">
+          <img src="images/bonsai-tool-bag.jpg" alt="Brown leather Bonsai Tool Bag with exterior pockets, sitting among bonsai trees" width="1100" height="825">
+          <span class="badge" aria-hidden="true">🌳</span>
+        </div>
+        <div class="body">
+          <h2>Bonsai Tool Bag (Bitterroot Saddle Co.)</h2>
+          <p class="price">$160</p>
+          <a class="view" href="https://bitterrootsaddleco.com/bonsai-tool-bag/" target="_blank" rel="noopener noreferrer">View it</a>
+        </div>
+      </article>
+
+      <article class="card" id="wish-bjj" data-price="100" data-order="6">
+        <div class="photo">
+          <img src="images/bjj-gift-card.jpg" alt="BJJ Fanatics gift card with a blue ribbon graphic" width="600" height="358">
+          <span class="badge" aria-hidden="true">🥋</span>
+        </div>
+        <div class="body">
+          <h2>BJJ Fanatics Gift Card</h2>
+          <p class="price">$100</p>
+          <a class="view" href="https://bjjfanatics.com/products/gift-card" target="_blank" rel="noopener noreferrer">View it</a>
+        </div>
+      </article>
+    </main>
+
+    <p class="empty" id="empty" hidden>No wishes in that price pocket. Try another filter.</p>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>If you grab something, a quick heads-up helps avoid doubles.</p>
+      <p class="fine">Prices are the ones listed here. The shop page has the latest.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
